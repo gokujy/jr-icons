@@ -6,7 +6,7 @@ export const trashIcon = {
   name: 'trash',
   displayName: 'Trash',
   category: 'actions',
-  tags: ["trash","jrng"],
+  tags: ["trash"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'polyline', attributes: { points: "4 7 20 7" } },

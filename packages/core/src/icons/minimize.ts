@@ -6,7 +6,7 @@ export const minimizeIcon = {
   name: 'minimize',
   displayName: 'Minimize',
   category: 'actions',
-  tags: ["minimize","jrng"],
+  tags: ["minimize"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'polyline', attributes: { points: "3 9 9 9 9 3" } },

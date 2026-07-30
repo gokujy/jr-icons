@@ -6,7 +6,7 @@ export const rows3Icon = {
   name: 'rows-3',
   displayName: 'Rows 3',
   category: 'application',
-  tags: ["rows","3","rows-3","jrng"],
+  tags: ["rows","3","rows-3"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'rect', attributes: { x: 3, y: 3, width: 18, height: 18, rx: 1 } },

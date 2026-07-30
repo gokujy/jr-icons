@@ -6,7 +6,7 @@ export const ellipsisIcon = {
   name: 'ellipsis',
   displayName: 'Ellipsis',
   category: 'actions',
-  tags: ["ellipsis","jrng"],
+  tags: ["ellipsis"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'circle', attributes: { cx: 5, cy: 12, r: 1 } },

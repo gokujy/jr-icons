@@ -6,7 +6,7 @@ export const layersIcon = {
   name: 'layers',
   displayName: 'Layers',
   category: 'application',
-  tags: ["layers","jrng"],
+  tags: ["layers"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'polyline', attributes: { points: "12 3 3 8 12 13 21 8 12 3" } },

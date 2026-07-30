@@ -6,7 +6,7 @@ export const textCursorInputIcon = {
   name: 'text-cursor-input',
   displayName: 'Text Cursor Input',
   category: 'application',
-  tags: ["text","cursor","input","text-cursor-input","jrng"],
+  tags: ["text","cursor","input","text-cursor-input"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'rect', attributes: { x: 3, y: 6, width: 18, height: 12, rx: 2 } },

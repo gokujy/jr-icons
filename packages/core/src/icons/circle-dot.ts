@@ -6,7 +6,7 @@ export const circleDotIcon = {
   name: 'circle-dot',
   displayName: 'Circle Dot',
   category: 'status',
-  tags: ["circle","dot","circle-dot","jrng"],
+  tags: ["circle","dot","circle-dot"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'circle', attributes: { cx: 12, cy: 12, r: 9 } },

@@ -6,7 +6,7 @@ export const rotateCwIcon = {
   name: 'rotate-cw',
   displayName: 'Rotate Cw',
   category: 'actions',
-  tags: ["rotate","cw","rotate-cw","jrng"],
+  tags: ["rotate","cw","rotate-cw"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M20 10a8 8 0 1 0-2 7.2" } },

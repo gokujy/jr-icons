@@ -6,7 +6,7 @@ export const eyeOffIcon = {
   name: 'eye-off',
   displayName: 'Eye Off',
   category: 'application',
-  tags: ["eye","off","eye-off","jrng"],
+  tags: ["eye","off","eye-off"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M4.3 7.3C3.1 8.6 2.5 10 2.5 10s3.3 5.8 9.5 5.8c1.2 0 2.3-.2 3.2-.6M8.8 4.6c1-.3 2-.4 3.2-.4 6.2 0 9.5 5.8 9.5 5.8s-.8 1.5-2.4 2.9" } },

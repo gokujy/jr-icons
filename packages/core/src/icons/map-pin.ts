@@ -6,7 +6,7 @@ export const mapPinIcon = {
   name: 'map-pin',
   displayName: 'Map Pin',
   category: 'places',
-  tags: ["map","pin","map-pin","jrng"],
+  tags: ["map","pin","map-pin"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M12 22s7-6.8 7-12a7 7 0 1 0-14 0c0 5.2 7 12 7 12z" } },

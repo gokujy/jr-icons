@@ -6,7 +6,7 @@ export const listIcon = {
   name: 'list',
   displayName: 'List',
   category: 'application',
-  tags: ["list","jrng"],
+  tags: ["list"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'circle', attributes: { cx: 4, cy: 6, r: .7 } },

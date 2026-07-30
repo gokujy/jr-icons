@@ -6,7 +6,7 @@ export const eraserIcon = {
   name: 'eraser',
   displayName: 'Eraser',
   category: 'actions',
-  tags: ["eraser","jrng"],
+  tags: ["eraser"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "m3.5 16 9.8-11a2 2 0 0 1 2.9-.1l3 2.8a2 2 0 0 1 .1 2.9L10 21H7z" } },

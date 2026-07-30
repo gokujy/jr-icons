@@ -6,7 +6,7 @@ export const triangleAlertIcon = {
   name: 'triangle-alert',
   displayName: 'Triangle Alert',
   category: 'status',
-  tags: ["triangle","alert","triangle-alert","jrng"],
+  tags: ["triangle","alert","triangle-alert"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M12 3 2.5 20h19z" } },

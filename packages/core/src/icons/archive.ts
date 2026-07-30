@@ -6,7 +6,7 @@ export const archiveIcon = {
   name: 'archive',
   displayName: 'Archive',
   category: 'application',
-  tags: ["archive","jrng"],
+  tags: ["archive"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'rect', attributes: { x: 3, y: 4, width: 18, height: 5, rx: 1 } },

@@ -6,7 +6,7 @@ export const codeIcon = {
   name: 'code',
   displayName: 'Code',
   category: 'application',
-  tags: ["code","jrng"],
+  tags: ["code"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'polyline', attributes: { points: "8.5 6.5 3 12 8.5 17.5" } },

@@ -6,7 +6,7 @@ export const bookOpenIcon = {
   name: 'book-open',
   displayName: 'Book Open',
   category: 'education',
-  tags: ["book","open","book-open","jrng"],
+  tags: ["book","open","book-open"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M12 6.5c-1.7-2-4-3-7.5-3v15c3.5 0 5.8 1 7.5 3z" } },

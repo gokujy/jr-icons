@@ -6,7 +6,7 @@ export const editIcon = {
   name: 'edit',
   displayName: 'Edit',
   category: 'actions',
-  tags: ["edit","jrng"],
+  tags: ["edit"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "m4 16.5-.8 4.3 4.3-.8L19 8.5 15.5 5z" } },

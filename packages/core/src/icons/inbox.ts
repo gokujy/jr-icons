@@ -6,7 +6,7 @@ export const inboxIcon = {
   name: 'inbox',
   displayName: 'Inbox',
   category: 'application',
-  tags: ["inbox","jrng"],
+  tags: ["inbox"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M4 5h16l2 10v5H2v-5z" } },

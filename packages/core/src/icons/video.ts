@@ -6,7 +6,7 @@ export const videoIcon = {
   name: 'video',
   displayName: 'Video',
   category: 'application',
-  tags: ["video","jrng"],
+  tags: ["video"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'rect', attributes: { x: 3, y: 6, width: 13, height: 12, rx: 2 } },

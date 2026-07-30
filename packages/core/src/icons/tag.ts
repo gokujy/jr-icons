@@ -6,7 +6,7 @@ export const tagIcon = {
   name: 'tag',
   displayName: 'Tag',
   category: 'business',
-  tags: ["tag","jrng"],
+  tags: ["tag"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M3 4h9l9 9-8 8-10-10z" } },

@@ -6,7 +6,7 @@ export const uploadIcon = {
   name: 'upload',
   displayName: 'Upload',
   category: 'actions',
-  tags: ["upload","jrng"],
+  tags: ["upload"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'line', attributes: { x1: 12, y1: 17, x2: 12, y2: 4 } },

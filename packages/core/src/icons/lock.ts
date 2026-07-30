@@ -6,7 +6,7 @@ export const lockIcon = {
   name: 'lock',
   displayName: 'Lock',
   category: 'application',
-  tags: ["lock","jrng"],
+  tags: ["lock"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'rect', attributes: { x: 5, y: 10, width: 14, height: 11, rx: 2 } },

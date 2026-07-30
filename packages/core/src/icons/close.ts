@@ -6,7 +6,7 @@ export const closeIcon = {
   name: 'close',
   displayName: 'Close',
   category: 'actions',
-  tags: ["close","jrng"],
+  tags: ["close"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'line', attributes: { x1: 6, y1: 6, x2: 18, y2: 18 } },

@@ -6,7 +6,7 @@ export const loaderCircleIcon = {
   name: 'loader-circle',
   displayName: 'Loader Circle',
   category: 'actions',
-  tags: ["loader","circle","loader-circle","jrng"],
+  tags: ["loader","circle","loader-circle"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M20.5 12a8.5 8.5 0 1 1-5.1-7.8" } },

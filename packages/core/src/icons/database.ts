@@ -6,7 +6,7 @@ export const databaseIcon = {
   name: 'database',
   displayName: 'Database',
   category: 'application',
-  tags: ["database","jrng"],
+  tags: ["database"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M4 6c0-2 3.6-3.5 8-3.5S20 4 20 6s-3.6 3.5-8 3.5S4 8 4 6z" } },

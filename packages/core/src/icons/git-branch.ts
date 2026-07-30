@@ -6,7 +6,7 @@ export const gitBranchIcon = {
   name: 'git-branch',
   displayName: 'Git Branch',
   category: 'application',
-  tags: ["git","branch","git-branch","jrng"],
+  tags: ["git","branch","git-branch"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'circle', attributes: { cx: 6, cy: 5, r: 2 } },

@@ -6,7 +6,7 @@ export const saveIcon = {
   name: 'save',
   displayName: 'Save',
   category: 'actions',
-  tags: ["save","jrng"],
+  tags: ["save"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M4 3h13l3 3v15H4z" } },

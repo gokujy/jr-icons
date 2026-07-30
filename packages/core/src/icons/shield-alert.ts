@@ -6,7 +6,7 @@ export const shieldAlertIcon = {
   name: 'shield-alert',
   displayName: 'Shield Alert',
   category: 'status',
-  tags: ["shield","alert","shield-alert","jrng"],
+  tags: ["shield","alert","shield-alert"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M12 3 20 6v5c0 5-3 8.5-8 10-5-1.5-8-5-8-10V6z" } },

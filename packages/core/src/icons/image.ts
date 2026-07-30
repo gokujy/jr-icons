@@ -6,7 +6,7 @@ export const imageIcon = {
   name: 'image',
   displayName: 'Image',
   category: 'application',
-  tags: ["image","jrng"],
+  tags: ["image"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'rect', attributes: { x: 3, y: 4, width: 18, height: 16, rx: 2 } },

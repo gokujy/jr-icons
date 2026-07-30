@@ -6,7 +6,7 @@ export const mousePointerClickIcon = {
   name: 'mouse-pointer-click',
   displayName: 'Mouse Pointer Click',
   category: 'actions',
-  tags: ["mouse","pointer","click","mouse-pointer-click","jrng"],
+  tags: ["mouse","pointer","click","mouse-pointer-click"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'polyline', attributes: { points: "8 4 8 17 11.5 13.5 15 20 18 18.5 14.5 12 20 11 8 4" } },

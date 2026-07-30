@@ -6,7 +6,7 @@ export const fileIcon = {
   name: 'file',
   displayName: 'File',
   category: 'application',
-  tags: ["file","jrng"],
+  tags: ["file"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M6 3h8l4 4v14H6z" } },

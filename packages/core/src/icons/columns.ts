@@ -6,7 +6,7 @@ export const columnsIcon = {
   name: 'columns',
   displayName: 'Columns',
   category: 'application',
-  tags: ["columns","jrng"],
+  tags: ["columns"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'rect', attributes: { x: 3, y: 4, width: 18, height: 16, rx: 1.5 } },

@@ -6,7 +6,7 @@ export const strikethroughIcon = {
   name: 'strikethrough',
   displayName: 'Strikethrough',
   category: 'application',
-  tags: ["strikethrough","jrng"],
+  tags: ["strikethrough"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M7 7c1-2 3-3 5.5-3 2 0 3.7.6 4.8 1.8M7.5 17.5c1 1.7 2.7 2.5 5 2.5 3 0 5-1.4 5-3.8 0-2.1-1.6-3.2-4.7-4.2" } },

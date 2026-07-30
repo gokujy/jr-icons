@@ -6,7 +6,7 @@ export const bellIcon = {
   name: 'bell',
   displayName: 'Bell',
   category: 'communication',
-  tags: ["bell","jrng"],
+  tags: ["bell"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M5 17h14l-1.7-2.3V10a5.3 5.3 0 0 0-10.6 0v4.7z" } },

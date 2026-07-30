@@ -6,7 +6,7 @@ export const lightbulbIcon = {
   name: 'lightbulb',
   displayName: 'Lightbulb',
   category: 'education',
-  tags: ["lightbulb","jrng"],
+  tags: ["lightbulb"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M8.5 15.5c-1.5-1.2-2.5-3-2.5-5a6 6 0 0 1 12 0c0 2-1 3.8-2.5 5L14 17.5h-4z" } },

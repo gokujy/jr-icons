@@ -6,7 +6,7 @@ export const eyeIcon = {
   name: 'eye',
   displayName: 'Eye',
   category: 'application',
-  tags: ["eye","jrng"],
+  tags: ["eye"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M2.5 12s3.3-5.8 9.5-5.8 9.5 5.8 9.5 5.8-3.3 5.8-9.5 5.8S2.5 12 2.5 12z" } },

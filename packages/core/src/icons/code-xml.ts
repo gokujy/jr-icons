@@ -6,7 +6,7 @@ export const codeXmlIcon = {
   name: 'code-xml',
   displayName: 'Code Xml',
   category: 'application',
-  tags: ["code","xml","code-xml","jrng"],
+  tags: ["code","xml","code-xml"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'polyline', attributes: { points: "8 7 3 12 8 17" } },

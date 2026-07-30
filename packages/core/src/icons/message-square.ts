@@ -6,7 +6,7 @@ export const messageSquareIcon = {
   name: 'message-square',
   displayName: 'Message Square',
   category: 'communication',
-  tags: ["message","square","message-square","jrng"],
+  tags: ["message","square","message-square"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M4 4h16v13H9l-5 4z" } },

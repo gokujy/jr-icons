@@ -6,7 +6,7 @@ export const chartNoAxesColumnIcon = {
   name: 'chart-no-axes-column',
   displayName: 'Chart No Axes Column',
   category: 'business',
-  tags: ["chart","no","axes","column","chart-no-axes-column","jrng"],
+  tags: ["chart","no","axes","column","chart-no-axes-column"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'rect', attributes: { x: 4, y: 12, width: 3.5, height: 8, rx: .7 } },

@@ -6,7 +6,7 @@ export const alignLeftIcon = {
   name: 'align-left',
   displayName: 'Align Left',
   category: 'application',
-  tags: ["align","left","align-left","jrng"],
+  tags: ["align","left","align-left"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'line', attributes: { x1: 3.5, y1: 5, x2: 20.5, y2: 5 } },

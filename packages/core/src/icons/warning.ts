@@ -6,7 +6,7 @@ export const warningIcon = {
   name: 'warning',
   displayName: 'Warning',
   category: 'status',
-  tags: ["warning","jrng"],
+  tags: ["warning"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M12 2.8 2.8 20.2h18.4z" } },

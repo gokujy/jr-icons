@@ -6,7 +6,7 @@ export const filterIcon = {
   name: 'filter',
   displayName: 'Filter',
   category: 'actions',
-  tags: ["filter","jrng"],
+  tags: ["filter"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'polyline', attributes: { points: "3 5 21 5 14 13 14 20 10 18 10 13 3 5" } },

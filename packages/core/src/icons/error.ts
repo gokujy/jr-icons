@@ -6,7 +6,7 @@ export const errorIcon = {
   name: 'error',
   displayName: 'Error',
   category: 'status',
-  tags: ["error","jrng"],
+  tags: ["error"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'circle', attributes: { cx: 12, cy: 12, r: 9 } },

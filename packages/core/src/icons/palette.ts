@@ -6,7 +6,7 @@ export const paletteIcon = {
   name: 'palette',
   displayName: 'Palette',
   category: 'application',
-  tags: ["palette","jrng"],
+  tags: ["palette"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M12 3a9 9 0 0 0 0 18h1.5a2 2 0 0 0 1.4-3.4 1.8 1.8 0 0 1 1.3-3.1H19a3 3 0 0 0 3-3A9 9 0 0 0 12 3z" } },

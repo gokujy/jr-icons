@@ -6,7 +6,7 @@ export const circleCheckIcon = {
   name: 'circle-check',
   displayName: 'Circle Check',
   category: 'actions',
-  tags: ["circle","check","circle-check","jrng"],
+  tags: ["circle","check","circle-check"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'circle', attributes: { cx: 12, cy: 12, r: 9 } },

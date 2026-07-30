@@ -6,7 +6,7 @@ export const moreVerticalIcon = {
   name: 'more-vertical',
   displayName: 'More Vertical',
   category: 'actions',
-  tags: ["more","vertical","more-vertical","jrng"],
+  tags: ["more","vertical","more-vertical"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'circle', attributes: { cx: 12, cy: 5, r: .8 } },

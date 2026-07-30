@@ -6,7 +6,7 @@ export const activityIcon = {
   name: 'activity',
   displayName: 'Activity',
   category: 'actions',
-  tags: ["activity","jrng"],
+  tags: ["activity"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'polyline', attributes: { points: "2.5 12 6.5 12 8.5 6 12 18 15 9 17 12 21.5 12" } },

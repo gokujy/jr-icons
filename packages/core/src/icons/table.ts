@@ -6,7 +6,7 @@ export const tableIcon = {
   name: 'table',
   displayName: 'Table',
   category: 'application',
-  tags: ["table","jrng"],
+  tags: ["table"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'rect', attributes: { x: 3, y: 4, width: 18, height: 16, rx: 1 } },

@@ -6,7 +6,7 @@ export const underlineIcon = {
   name: 'underline',
   displayName: 'Underline',
   category: 'application',
-  tags: ["underline","jrng"],
+  tags: ["underline"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M6 4v7a6 6 0 0 0 12 0V4" } },

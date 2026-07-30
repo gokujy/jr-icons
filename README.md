@@ -16,9 +16,8 @@ JR Icons is an independently developed SVG icon library. Its immutable TypeScrip
 framework or DOM dependency, so the same definitions work in browsers, servers, Angular, React,
 plain TypeScript, and future adapters. Every SVG in this repository is original project artwork.
 
-The current catalogue contains 117 icons. It covers the icon names used by JRNG UI’s library and
-documentation—including application, editor, file, status, navigation, dashboard, and media
-concepts—while remaining independently implemented and independently consumable.
+The current catalogue contains 117 independently implemented icons covering application, editor,
+file, status, navigation, dashboard, and media concepts.
 
 ## Installation
 
@@ -194,12 +193,6 @@ Useful commands:
 Read [CONTRIBUTING.md](./CONTRIBUTING.md) and the
 [SVG contribution guide](./assets/icons/README.md). Icon pull requests must confirm originality:
 copied, traced, or path-derived artwork from any other icon library is not accepted.
-
-## JRNG UI relationship
-
-JR Icons is independent from JRNG UI and does not depend on it. JRNG UI can later implement a
-`<j-icon>` wrapper that internally uses `@jr-icons/angular`; this repository exposes only
-`<jr-icon>`.
 
 ## Releases
 

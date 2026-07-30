@@ -6,7 +6,7 @@ export const componentIcon = {
   name: 'component',
   displayName: 'Component',
   category: 'application',
-  tags: ["component","jrng"],
+  tags: ["component"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'rect', attributes: { x: 4, y: 4, width: 7, height: 7, rx: 1 } },

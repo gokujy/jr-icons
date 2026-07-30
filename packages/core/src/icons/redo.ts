@@ -6,7 +6,7 @@ export const redoIcon = {
   name: 'redo',
   displayName: 'Redo',
   category: 'actions',
-  tags: ["redo","jrng"],
+  tags: ["redo"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M19 11h-8a6 6 0 0 0-6 6" } },

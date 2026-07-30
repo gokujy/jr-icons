@@ -6,7 +6,7 @@ export const routeIcon = {
   name: 'route',
   displayName: 'Route',
   category: 'navigation',
-  tags: ["route","jrng"],
+  tags: ["route"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'circle', attributes: { cx: 5, cy: 18, r: 2 } },

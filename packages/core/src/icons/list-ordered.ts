@@ -6,7 +6,7 @@ export const listOrderedIcon = {
   name: 'list-ordered',
   displayName: 'List Ordered',
   category: 'application',
-  tags: ["list","ordered","list-ordered","jrng"],
+  tags: ["list","ordered","list-ordered"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M3 5h1v3M3 12h2l-2 3h2M3 18h2l-2 3h2" } },

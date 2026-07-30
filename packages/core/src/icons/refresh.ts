@@ -6,7 +6,7 @@ export const refreshIcon = {
   name: 'refresh',
   displayName: 'Refresh',
   category: 'actions',
-  tags: ["refresh","jrng"],
+  tags: ["refresh"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M19.5 9a8 8 0 1 0 .2 5.2" } },

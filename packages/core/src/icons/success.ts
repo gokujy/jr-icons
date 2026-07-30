@@ -6,7 +6,7 @@ export const successIcon = {
   name: 'success',
   displayName: 'Success',
   category: 'status',
-  tags: ["success","jrng"],
+  tags: ["success"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'circle', attributes: { cx: 12, cy: 12, r: 9 } },

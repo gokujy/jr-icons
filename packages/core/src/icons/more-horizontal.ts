@@ -6,7 +6,7 @@ export const moreHorizontalIcon = {
   name: 'more-horizontal',
   displayName: 'More Horizontal',
   category: 'actions',
-  tags: ["more","horizontal","more-horizontal","jrng"],
+  tags: ["more","horizontal","more-horizontal"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'circle', attributes: { cx: 5, cy: 12, r: .8 } },

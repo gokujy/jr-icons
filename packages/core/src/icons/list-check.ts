@@ -6,7 +6,7 @@ export const listCheckIcon = {
   name: 'list-check',
   displayName: 'List Check',
   category: 'application',
-  tags: ["list","check","list-check","jrng"],
+  tags: ["list","check","list-check"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'polyline', attributes: { points: "2.5 6 4 7.5 7 4.5" } },

@@ -6,7 +6,7 @@ export const refreshCwIcon = {
   name: 'refresh-cw',
   displayName: 'Refresh Cw',
   category: 'actions',
-  tags: ["refresh","cw","refresh-cw","jrng"],
+  tags: ["refresh","cw","refresh-cw"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M20 8a8.5 8.5 0 0 0-14.5-2L3 8.5" } },

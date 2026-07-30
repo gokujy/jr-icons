@@ -6,7 +6,7 @@ export const fileTextIcon = {
   name: 'file-text',
   displayName: 'File Text',
   category: 'application',
-  tags: ["file","text","file-text","jrng"],
+  tags: ["file","text","file-text"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M5.5 3h8.5l4.5 4.5V21h-13z" } },

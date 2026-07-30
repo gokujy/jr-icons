@@ -6,7 +6,7 @@ export const layoutGridIcon = {
   name: 'layout-grid',
   displayName: 'Layout Grid',
   category: 'application',
-  tags: ["layout","grid","layout-grid","jrng"],
+  tags: ["layout","grid","layout-grid"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'rect', attributes: { x: 3, y: 3, width: 8, height: 8, rx: 1 } },

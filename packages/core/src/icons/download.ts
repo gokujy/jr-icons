@@ -6,7 +6,7 @@ export const downloadIcon = {
   name: 'download',
   displayName: 'Download',
   category: 'actions',
-  tags: ["download","jrng"],
+  tags: ["download"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'line', attributes: { x1: 12, y1: 3, x2: 12, y2: 16 } },

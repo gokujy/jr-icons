@@ -6,7 +6,7 @@ export const mailIcon = {
   name: 'mail',
   displayName: 'Mail',
   category: 'communication',
-  tags: ["mail","jrng"],
+  tags: ["mail"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'rect', attributes: { x: 3, y: 5, width: 18, height: 14, rx: 2 } },

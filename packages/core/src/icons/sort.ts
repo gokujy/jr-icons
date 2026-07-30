@@ -6,7 +6,7 @@ export const sortIcon = {
   name: 'sort',
   displayName: 'Sort',
   category: 'actions',
-  tags: ["sort","jrng"],
+  tags: ["sort"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'line', attributes: { x1: 8, y1: 4, x2: 8, y2: 20 } },

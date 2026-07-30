@@ -6,7 +6,7 @@ export const boxesIcon = {
   name: 'boxes',
   displayName: 'Boxes',
   category: 'application',
-  tags: ["boxes","jrng"],
+  tags: ["boxes"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'rect', attributes: { x: 3, y: 3, width: 7, height: 7, rx: 1 } },

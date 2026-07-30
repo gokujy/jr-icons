@@ -6,7 +6,7 @@ export const italicIcon = {
   name: 'italic',
   displayName: 'Italic',
   category: 'application',
-  tags: ["italic","jrng"],
+  tags: ["italic"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'line', attributes: { x1: 10, y1: 4, x2: 18, y2: 4 } },

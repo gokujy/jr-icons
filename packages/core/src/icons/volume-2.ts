@@ -6,7 +6,7 @@ export const volume2Icon = {
   name: 'volume-2',
   displayName: 'Volume 2',
   category: 'communication',
-  tags: ["volume","2","volume-2","jrng"],
+  tags: ["volume","2","volume-2"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'polyline', attributes: { points: "3 10 7 10 12 6 12 18 7 14 3 14 3 10" } },

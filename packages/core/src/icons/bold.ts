@@ -6,7 +6,7 @@ export const boldIcon = {
   name: 'bold',
   displayName: 'Bold',
   category: 'application',
-  tags: ["bold","jrng"],
+  tags: ["bold"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M7 4h6.2a3.8 3.8 0 0 1 0 7.6H7zm0 7.6h7a4.2 4.2 0 0 1 0 8.4H7z" } },

@@ -6,7 +6,7 @@ export const toggleLeftIcon = {
   name: 'toggle-left',
   displayName: 'Toggle Left',
   category: 'application',
-  tags: ["toggle","left","toggle-left","jrng"],
+  tags: ["toggle","left","toggle-left"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'rect', attributes: { x: 3, y: 7, width: 18, height: 10, rx: 5 } },

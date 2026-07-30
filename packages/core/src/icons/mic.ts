@@ -6,7 +6,7 @@ export const micIcon = {
   name: 'mic',
   displayName: 'Mic',
   category: 'actions',
-  tags: ["mic","jrng"],
+  tags: ["mic"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'rect', attributes: { x: 9, y: 3, width: 6, height: 11, rx: 3 } },

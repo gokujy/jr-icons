@@ -6,7 +6,7 @@ export const moveHorizontalIcon = {
   name: 'move-horizontal',
   displayName: 'Move Horizontal',
   category: 'actions',
-  tags: ["move","horizontal","move-horizontal","jrng"],
+  tags: ["move","horizontal","move-horizontal"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'line', attributes: { x1: 3, y1: 12, x2: 21, y2: 12 } },

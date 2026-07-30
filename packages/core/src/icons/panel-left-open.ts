@@ -6,7 +6,7 @@ export const panelLeftOpenIcon = {
   name: 'panel-left-open',
   displayName: 'Panel Left Open',
   category: 'application',
-  tags: ["panel","left","open","panel-left-open","jrng"],
+  tags: ["panel","left","open","panel-left-open"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'rect', attributes: { x: 3, y: 3, width: 18, height: 18, rx: 1 } },

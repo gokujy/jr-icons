@@ -6,7 +6,7 @@ export const accessibilityIcon = {
   name: 'accessibility',
   displayName: 'Accessibility',
   category: 'people',
-  tags: ["accessibility","jrng"],
+  tags: ["accessibility"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'circle', attributes: { cx: 12, cy: 4.2, r: 1.7 } },

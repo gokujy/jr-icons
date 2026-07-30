@@ -6,7 +6,7 @@ export const arrowRightIcon = {
   name: 'arrow-right',
   displayName: 'Arrow Right',
   category: 'actions',
-  tags: ["arrow","right","arrow-right","jrng"],
+  tags: ["arrow","right","arrow-right"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'line', attributes: { x1: 3.5, y1: 12, x2: 20, y2: 12 } },

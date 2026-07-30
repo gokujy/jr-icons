@@ -6,7 +6,7 @@ export const panelTopIcon = {
   name: 'panel-top',
   displayName: 'Panel Top',
   category: 'application',
-  tags: ["panel","top","panel-top","jrng"],
+  tags: ["panel","top","panel-top"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'rect', attributes: { x: 3, y: 3, width: 18, height: 18, rx: 1 } },

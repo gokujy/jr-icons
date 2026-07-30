@@ -5,15 +5,13 @@ export const iconMetadata = {
   "accessibility": {
     "category": "people",
     "tags": [
-      "accessibility",
-      "jrng"
+      "accessibility"
     ]
   },
   "activity": {
     "category": "actions",
     "tags": [
-      "activity",
-      "jrng"
+      "activity"
     ]
   },
   "align-center": {
@@ -21,8 +19,7 @@ export const iconMetadata = {
     "tags": [
       "align",
       "center",
-      "align-center",
-      "jrng"
+      "align-center"
     ]
   },
   "align-left": {
@@ -30,8 +27,7 @@ export const iconMetadata = {
     "tags": [
       "align",
       "left",
-      "align-left",
-      "jrng"
+      "align-left"
     ]
   },
   "align-right": {
@@ -39,15 +35,13 @@ export const iconMetadata = {
     "tags": [
       "align",
       "right",
-      "align-right",
-      "jrng"
+      "align-right"
     ]
   },
   "archive": {
     "category": "application",
     "tags": [
-      "archive",
-      "jrng"
+      "archive"
     ]
   },
   "arrow-right": {
@@ -55,15 +49,13 @@ export const iconMetadata = {
     "tags": [
       "arrow",
       "right",
-      "arrow-right",
-      "jrng"
+      "arrow-right"
     ]
   },
   "badge": {
     "category": "business",
     "tags": [
-      "badge",
-      "jrng"
+      "badge"
     ]
   },
   "badge-check": {
@@ -71,22 +63,19 @@ export const iconMetadata = {
     "tags": [
       "badge",
       "check",
-      "badge-check",
-      "jrng"
+      "badge-check"
     ]
   },
   "bell": {
     "category": "communication",
     "tags": [
-      "bell",
-      "jrng"
+      "bell"
     ]
   },
   "bold": {
     "category": "application",
     "tags": [
-      "bold",
-      "jrng"
+      "bold"
     ]
   },
   "book-open": {
@@ -94,29 +83,25 @@ export const iconMetadata = {
     "tags": [
       "book",
       "open",
-      "book-open",
-      "jrng"
+      "book-open"
     ]
   },
   "box": {
     "category": "application",
     "tags": [
-      "box",
-      "jrng"
+      "box"
     ]
   },
   "boxes": {
     "category": "application",
     "tags": [
-      "boxes",
-      "jrng"
+      "boxes"
     ]
   },
   "calendar": {
     "category": "places",
     "tags": [
-      "calendar",
-      "jrng"
+      "calendar"
     ]
   },
   "chart-no-axes-column": {
@@ -126,8 +111,7 @@ export const iconMetadata = {
       "no",
       "axes",
       "column",
-      "chart-no-axes-column",
-      "jrng"
+      "chart-no-axes-column"
     ]
   },
   "check": {
@@ -142,8 +126,7 @@ export const iconMetadata = {
     "category": "actions",
     "tags": [
       "check",
-      "check-check",
-      "jrng"
+      "check-check"
     ]
   },
   "chevron-down": {
@@ -183,8 +166,7 @@ export const iconMetadata = {
     "tags": [
       "circle",
       "check",
-      "circle-check",
-      "jrng"
+      "circle-check"
     ]
   },
   "circle-dot": {
@@ -192,15 +174,13 @@ export const iconMetadata = {
     "tags": [
       "circle",
       "dot",
-      "circle-dot",
-      "jrng"
+      "circle-dot"
     ]
   },
   "clock": {
     "category": "places",
     "tags": [
-      "clock",
-      "jrng"
+      "clock"
     ]
   },
   "clock-3": {
@@ -208,22 +188,19 @@ export const iconMetadata = {
     "tags": [
       "clock",
       "3",
-      "clock-3",
-      "jrng"
+      "clock-3"
     ]
   },
   "close": {
     "category": "actions",
     "tags": [
-      "close",
-      "jrng"
+      "close"
     ]
   },
   "code": {
     "category": "application",
     "tags": [
-      "code",
-      "jrng"
+      "code"
     ]
   },
   "code-xml": {
@@ -231,15 +208,13 @@ export const iconMetadata = {
     "tags": [
       "code",
       "xml",
-      "code-xml",
-      "jrng"
+      "code-xml"
     ]
   },
   "columns": {
     "category": "application",
     "tags": [
-      "columns",
-      "jrng"
+      "columns"
     ]
   },
   "columns-3": {
@@ -247,71 +222,61 @@ export const iconMetadata = {
     "tags": [
       "columns",
       "3",
-      "columns-3",
-      "jrng"
+      "columns-3"
     ]
   },
   "component": {
     "category": "application",
     "tags": [
-      "component",
-      "jrng"
+      "component"
     ]
   },
   "copy": {
     "category": "actions",
     "tags": [
-      "copy",
-      "jrng"
+      "copy"
     ]
   },
   "database": {
     "category": "application",
     "tags": [
-      "database",
-      "jrng"
+      "database"
     ]
   },
   "download": {
     "category": "actions",
     "tags": [
-      "download",
-      "jrng"
+      "download"
     ]
   },
   "edit": {
     "category": "actions",
     "tags": [
-      "edit",
-      "jrng"
+      "edit"
     ]
   },
   "ellipsis": {
     "category": "actions",
     "tags": [
-      "ellipsis",
-      "jrng"
+      "ellipsis"
     ]
   },
   "eraser": {
     "category": "actions",
     "tags": [
-      "eraser",
-      "jrng"
+      "eraser"
     ]
   },
   "error": {
     "category": "status",
     "tags": [
-      "error",
-      "jrng"
+      "error"
     ]
   },
   "eye": {
     "category": "application",
     "tags": [
-      "eye",
-      "jrng"
+      "eye"
     ]
   },
   "eye-off": {
@@ -319,15 +284,13 @@ export const iconMetadata = {
     "tags": [
       "eye",
       "off",
-      "eye-off",
-      "jrng"
+      "eye-off"
     ]
   },
   "file": {
     "category": "application",
     "tags": [
-      "file",
-      "jrng"
+      "file"
     ]
   },
   "file-text": {
@@ -335,22 +298,19 @@ export const iconMetadata = {
     "tags": [
       "file",
       "text",
-      "file-text",
-      "jrng"
+      "file-text"
     ]
   },
   "filter": {
     "category": "actions",
     "tags": [
-      "filter",
-      "jrng"
+      "filter"
     ]
   },
   "folder": {
     "category": "application",
     "tags": [
-      "folder",
-      "jrng"
+      "folder"
     ]
   },
   "folder-code": {
@@ -358,8 +318,7 @@ export const iconMetadata = {
     "tags": [
       "folder",
       "code",
-      "folder-code",
-      "jrng"
+      "folder-code"
     ]
   },
   "git-branch": {
@@ -367,8 +326,7 @@ export const iconMetadata = {
     "tags": [
       "git",
       "branch",
-      "git-branch",
-      "jrng"
+      "git-branch"
     ]
   },
   "home": {
@@ -382,15 +340,13 @@ export const iconMetadata = {
   "image": {
     "category": "application",
     "tags": [
-      "image",
-      "jrng"
+      "image"
     ]
   },
   "inbox": {
     "category": "application",
     "tags": [
-      "inbox",
-      "jrng"
+      "inbox"
     ]
   },
   "info": {
@@ -404,15 +360,13 @@ export const iconMetadata = {
   "italic": {
     "category": "application",
     "tags": [
-      "italic",
-      "jrng"
+      "italic"
     ]
   },
   "layers": {
     "category": "application",
     "tags": [
-      "layers",
-      "jrng"
+      "layers"
     ]
   },
   "layout-dashboard": {
@@ -420,8 +374,7 @@ export const iconMetadata = {
     "tags": [
       "layout",
       "dashboard",
-      "layout-dashboard",
-      "jrng"
+      "layout-dashboard"
     ]
   },
   "layout-grid": {
@@ -429,29 +382,25 @@ export const iconMetadata = {
     "tags": [
       "layout",
       "grid",
-      "layout-grid",
-      "jrng"
+      "layout-grid"
     ]
   },
   "lightbulb": {
     "category": "education",
     "tags": [
-      "lightbulb",
-      "jrng"
+      "lightbulb"
     ]
   },
   "link": {
     "category": "actions",
     "tags": [
-      "link",
-      "jrng"
+      "link"
     ]
   },
   "list": {
     "category": "application",
     "tags": [
-      "list",
-      "jrng"
+      "list"
     ]
   },
   "list-check": {
@@ -459,8 +408,7 @@ export const iconMetadata = {
     "tags": [
       "list",
       "check",
-      "list-check",
-      "jrng"
+      "list-check"
     ]
   },
   "list-filter": {
@@ -468,8 +416,7 @@ export const iconMetadata = {
     "tags": [
       "list",
       "filter",
-      "list-filter",
-      "jrng"
+      "list-filter"
     ]
   },
   "list-ordered": {
@@ -477,8 +424,7 @@ export const iconMetadata = {
     "tags": [
       "list",
       "ordered",
-      "list-ordered",
-      "jrng"
+      "list-ordered"
     ]
   },
   "loader-circle": {
@@ -486,29 +432,25 @@ export const iconMetadata = {
     "tags": [
       "loader",
       "circle",
-      "loader-circle",
-      "jrng"
+      "loader-circle"
     ]
   },
   "loading": {
     "category": "actions",
     "tags": [
-      "loading",
-      "jrng"
+      "loading"
     ]
   },
   "lock": {
     "category": "application",
     "tags": [
-      "lock",
-      "jrng"
+      "lock"
     ]
   },
   "mail": {
     "category": "communication",
     "tags": [
-      "mail",
-      "jrng"
+      "mail"
     ]
   },
   "map-pin": {
@@ -516,15 +458,13 @@ export const iconMetadata = {
     "tags": [
       "map",
       "pin",
-      "map-pin",
-      "jrng"
+      "map-pin"
     ]
   },
   "maximize": {
     "category": "actions",
     "tags": [
-      "maximize",
-      "jrng"
+      "maximize"
     ]
   },
   "menu": {
@@ -540,8 +480,7 @@ export const iconMetadata = {
     "tags": [
       "message",
       "square",
-      "message-square",
-      "jrng"
+      "message-square"
     ]
   },
   "message-square-more": {
@@ -550,22 +489,19 @@ export const iconMetadata = {
       "message",
       "square",
       "more",
-      "message-square-more",
-      "jrng"
+      "message-square-more"
     ]
   },
   "mic": {
     "category": "actions",
     "tags": [
-      "mic",
-      "jrng"
+      "mic"
     ]
   },
   "minimize": {
     "category": "actions",
     "tags": [
-      "minimize",
-      "jrng"
+      "minimize"
     ]
   },
   "minus": {
@@ -581,8 +517,7 @@ export const iconMetadata = {
     "tags": [
       "more",
       "horizontal",
-      "more-horizontal",
-      "jrng"
+      "more-horizontal"
     ]
   },
   "more-vertical": {
@@ -590,8 +525,7 @@ export const iconMetadata = {
     "tags": [
       "more",
       "vertical",
-      "more-vertical",
-      "jrng"
+      "more-vertical"
     ]
   },
   "mouse-pointer-click": {
@@ -600,8 +534,7 @@ export const iconMetadata = {
       "mouse",
       "pointer",
       "click",
-      "mouse-pointer-click",
-      "jrng"
+      "mouse-pointer-click"
     ]
   },
   "move-horizontal": {
@@ -609,15 +542,13 @@ export const iconMetadata = {
     "tags": [
       "move",
       "horizontal",
-      "move-horizontal",
-      "jrng"
+      "move-horizontal"
     ]
   },
   "palette": {
     "category": "application",
     "tags": [
-      "palette",
-      "jrng"
+      "palette"
     ]
   },
   "panel-left": {
@@ -625,8 +556,7 @@ export const iconMetadata = {
     "tags": [
       "panel",
       "left",
-      "panel-left",
-      "jrng"
+      "panel-left"
     ]
   },
   "panel-left-open": {
@@ -635,8 +565,7 @@ export const iconMetadata = {
       "panel",
       "left",
       "open",
-      "panel-left-open",
-      "jrng"
+      "panel-left-open"
     ]
   },
   "panel-right-open": {
@@ -645,8 +574,7 @@ export const iconMetadata = {
       "panel",
       "right",
       "open",
-      "panel-right-open",
-      "jrng"
+      "panel-right-open"
     ]
   },
   "panel-top": {
@@ -654,8 +582,7 @@ export const iconMetadata = {
     "tags": [
       "panel",
       "top",
-      "panel-top",
-      "jrng"
+      "panel-top"
     ]
   },
   "plus": {
@@ -669,22 +596,19 @@ export const iconMetadata = {
   "presentation": {
     "category": "application",
     "tags": [
-      "presentation",
-      "jrng"
+      "presentation"
     ]
   },
   "redo": {
     "category": "actions",
     "tags": [
-      "redo",
-      "jrng"
+      "redo"
     ]
   },
   "refresh": {
     "category": "actions",
     "tags": [
-      "refresh",
-      "jrng"
+      "refresh"
     ]
   },
   "refresh-cw": {
@@ -692,8 +616,7 @@ export const iconMetadata = {
     "tags": [
       "refresh",
       "cw",
-      "refresh-cw",
-      "jrng"
+      "refresh-cw"
     ]
   },
   "rotate-cw": {
@@ -701,15 +624,13 @@ export const iconMetadata = {
     "tags": [
       "rotate",
       "cw",
-      "rotate-cw",
-      "jrng"
+      "rotate-cw"
     ]
   },
   "route": {
     "category": "navigation",
     "tags": [
-      "route",
-      "jrng"
+      "route"
     ]
   },
   "rows-3": {
@@ -717,15 +638,13 @@ export const iconMetadata = {
     "tags": [
       "rows",
       "3",
-      "rows-3",
-      "jrng"
+      "rows-3"
     ]
   },
   "save": {
     "category": "actions",
     "tags": [
-      "save",
-      "jrng"
+      "save"
     ]
   },
   "scan-line": {
@@ -733,8 +652,7 @@ export const iconMetadata = {
     "tags": [
       "scan",
       "line",
-      "scan-line",
-      "jrng"
+      "scan-line"
     ]
   },
   "search": {
@@ -758,57 +676,49 @@ export const iconMetadata = {
     "tags": [
       "shield",
       "alert",
-      "shield-alert",
-      "jrng"
+      "shield-alert"
     ]
   },
   "sort": {
     "category": "actions",
     "tags": [
-      "sort",
-      "jrng"
+      "sort"
     ]
   },
   "square": {
     "category": "application",
     "tags": [
-      "square",
-      "jrng"
+      "square"
     ]
   },
   "strikethrough": {
     "category": "application",
     "tags": [
-      "strikethrough",
-      "jrng"
+      "strikethrough"
     ]
   },
   "success": {
     "category": "status",
     "tags": [
-      "success",
-      "jrng"
+      "success"
     ]
   },
   "table": {
     "category": "application",
     "tags": [
-      "table",
-      "jrng"
+      "table"
     ]
   },
   "tag": {
     "category": "business",
     "tags": [
-      "tag",
-      "jrng"
+      "tag"
     ]
   },
   "text": {
     "category": "application",
     "tags": [
-      "text",
-      "jrng"
+      "text"
     ]
   },
   "text-cursor-input": {
@@ -817,8 +727,7 @@ export const iconMetadata = {
       "text",
       "cursor",
       "input",
-      "text-cursor-input",
-      "jrng"
+      "text-cursor-input"
     ]
   },
   "toggle-left": {
@@ -826,15 +735,13 @@ export const iconMetadata = {
     "tags": [
       "toggle",
       "left",
-      "toggle-left",
-      "jrng"
+      "toggle-left"
     ]
   },
   "trash": {
     "category": "actions",
     "tags": [
-      "trash",
-      "jrng"
+      "trash"
     ]
   },
   "triangle-alert": {
@@ -842,29 +749,25 @@ export const iconMetadata = {
     "tags": [
       "triangle",
       "alert",
-      "triangle-alert",
-      "jrng"
+      "triangle-alert"
     ]
   },
   "underline": {
     "category": "application",
     "tags": [
-      "underline",
-      "jrng"
+      "underline"
     ]
   },
   "undo": {
     "category": "actions",
     "tags": [
-      "undo",
-      "jrng"
+      "undo"
     ]
   },
   "upload": {
     "category": "actions",
     "tags": [
-      "upload",
-      "jrng"
+      "upload"
     ]
   },
   "user": {
@@ -886,8 +789,7 @@ export const iconMetadata = {
   "video": {
     "category": "application",
     "tags": [
-      "video",
-      "jrng"
+      "video"
     ]
   },
   "volume-2": {
@@ -895,22 +797,19 @@ export const iconMetadata = {
     "tags": [
       "volume",
       "2",
-      "volume-2",
-      "jrng"
+      "volume-2"
     ]
   },
   "warning": {
     "category": "status",
     "tags": [
-      "warning",
-      "jrng"
+      "warning"
     ]
   },
   "waves": {
     "category": "status",
     "tags": [
-      "waves",
-      "jrng"
+      "waves"
     ]
   },
   "x": {
@@ -926,8 +825,7 @@ export const iconMetadata = {
     "tags": [
       "zoom",
       "in",
-      "zoom-in",
-      "jrng"
+      "zoom-in"
     ]
   }
 } as const satisfies Readonly<

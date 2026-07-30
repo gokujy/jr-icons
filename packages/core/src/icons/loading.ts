@@ -6,7 +6,7 @@ export const loadingIcon = {
   name: 'loading',
   displayName: 'Loading',
   category: 'actions',
-  tags: ["loading","jrng"],
+  tags: ["loading"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M12 3.5a8.5 8.5 0 0 1 8.5 8.5" } },

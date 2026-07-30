@@ -6,7 +6,7 @@ export const layoutDashboardIcon = {
   name: 'layout-dashboard',
   displayName: 'Layout Dashboard',
   category: 'application',
-  tags: ["layout","dashboard","layout-dashboard","jrng"],
+  tags: ["layout","dashboard","layout-dashboard"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'rect', attributes: { x: 3, y: 3, width: 8, height: 11, rx: 1 } },

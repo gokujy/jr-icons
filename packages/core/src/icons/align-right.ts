@@ -6,7 +6,7 @@ export const alignRightIcon = {
   name: 'align-right',
   displayName: 'Align Right',
   category: 'application',
-  tags: ["align","right","align-right","jrng"],
+  tags: ["align","right","align-right"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'line', attributes: { x1: 3.5, y1: 5, x2: 20.5, y2: 5 } },

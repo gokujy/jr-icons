@@ -6,7 +6,7 @@ export const badgeCheckIcon = {
   name: 'badge-check',
   displayName: 'Badge Check',
   category: 'business',
-  tags: ["badge","check","badge-check","jrng"],
+  tags: ["badge","check","badge-check"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'circle', attributes: { cx: 12, cy: 10, r: 6 } },

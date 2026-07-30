@@ -6,7 +6,7 @@ export const clockIcon = {
   name: 'clock',
   displayName: 'Clock',
   category: 'places',
-  tags: ["clock","jrng"],
+  tags: ["clock"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'circle', attributes: { cx: 12, cy: 12, r: 9 } },

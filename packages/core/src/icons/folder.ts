@@ -6,7 +6,7 @@ export const folderIcon = {
   name: 'folder',
   displayName: 'Folder',
   category: 'application',
-  tags: ["folder","jrng"],
+  tags: ["folder"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M3 6h7l2 2h9v12H3z" } },

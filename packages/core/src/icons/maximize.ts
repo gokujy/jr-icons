@@ -6,7 +6,7 @@ export const maximizeIcon = {
   name: 'maximize',
   displayName: 'Maximize',
   category: 'actions',
-  tags: ["maximize","jrng"],
+  tags: ["maximize"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'polyline', attributes: { points: "9 3 3 3 3 9" } },

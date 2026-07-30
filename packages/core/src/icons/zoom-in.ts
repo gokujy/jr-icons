@@ -6,7 +6,7 @@ export const zoomInIcon = {
   name: 'zoom-in',
   displayName: 'Zoom In',
   category: 'actions',
-  tags: ["zoom","in","zoom-in","jrng"],
+  tags: ["zoom","in","zoom-in"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'circle', attributes: { cx: 10.5, cy: 10.5, r: 6.5 } },

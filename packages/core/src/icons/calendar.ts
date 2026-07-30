@@ -6,7 +6,7 @@ export const calendarIcon = {
   name: 'calendar',
   displayName: 'Calendar',
   category: 'places',
-  tags: ["calendar","jrng"],
+  tags: ["calendar"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'rect', attributes: { x: 3.5, y: 5, width: 17, height: 16, rx: 2 } },

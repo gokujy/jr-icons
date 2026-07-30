@@ -6,7 +6,7 @@ export const scanLineIcon = {
   name: 'scan-line',
   displayName: 'Scan Line',
   category: 'actions',
-  tags: ["scan","line","scan-line","jrng"],
+  tags: ["scan","line","scan-line"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'polyline', attributes: { points: "8 3 3 3 3 8" } },

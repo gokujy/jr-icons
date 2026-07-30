@@ -6,7 +6,7 @@ export const copyIcon = {
   name: 'copy',
   displayName: 'Copy',
   category: 'actions',
-  tags: ["copy","jrng"],
+  tags: ["copy"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'rect', attributes: { x: 7, y: 7, width: 13, height: 13, rx: 2 } },

@@ -6,7 +6,7 @@ export const listFilterIcon = {
   name: 'list-filter',
   displayName: 'List Filter',
   category: 'actions',
-  tags: ["list","filter","list-filter","jrng"],
+  tags: ["list","filter","list-filter"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'line', attributes: { x1: 3, y1: 6, x2: 14, y2: 6 } },

@@ -6,7 +6,7 @@ export const alignCenterIcon = {
   name: 'align-center',
   displayName: 'Align Center',
   category: 'application',
-  tags: ["align","center","align-center","jrng"],
+  tags: ["align","center","align-center"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'line', attributes: { x1: 4, y1: 5, x2: 20, y2: 5 } },

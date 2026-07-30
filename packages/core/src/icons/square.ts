@@ -6,7 +6,7 @@ export const squareIcon = {
   name: 'square',
   displayName: 'Square',
   category: 'application',
-  tags: ["square","jrng"],
+  tags: ["square"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'rect', attributes: { x: 4, y: 4, width: 16, height: 16, rx: 1 } },

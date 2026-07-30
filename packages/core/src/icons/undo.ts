@@ -6,7 +6,7 @@ export const undoIcon = {
   name: 'undo',
   displayName: 'Undo',
   category: 'actions',
-  tags: ["undo","jrng"],
+  tags: ["undo"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M5 11h8a6 6 0 0 1 6 6" } },

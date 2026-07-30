@@ -6,7 +6,7 @@ export const linkIcon = {
   name: 'link',
   displayName: 'Link',
   category: 'actions',
-  tags: ["link","jrng"],
+  tags: ["link"],
   viewBox: '0 0 24 24',
   nodes: [
     { type: 'path', attributes: { d: "M9.5 14.5 7.8 16.2a3.5 3.5 0 0 1-5-5l3-3a3.5 3.5 0 0 1 5 0" } },
