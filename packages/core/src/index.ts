@@ -1,0 +1,11 @@
+export * from './accessibility.js';
+export * from './constants.js';
+export * from './escape.js';
+export * from './generated/exports.js';
+export { iconMetadata } from './generated/metadata.js';
+export { iconDefinitions, iconNames } from './generated/registry.js';
+export type { IconName } from './generated/registry.js';
+export * from './registry.js';
+export * from './serialize.js';
+export * from './types.js';
+export * from './validation.js';

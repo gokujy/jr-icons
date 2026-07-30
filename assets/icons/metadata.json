@@ -1,0 +1,470 @@
+{
+  "accessibility": {
+    "category": "people",
+    "tags": ["accessibility", "jrng"]
+  },
+  "activity": {
+    "category": "actions",
+    "tags": ["activity", "jrng"]
+  },
+  "align-center": {
+    "category": "application",
+    "tags": ["align", "center", "align-center", "jrng"]
+  },
+  "align-left": {
+    "category": "application",
+    "tags": ["align", "left", "align-left", "jrng"]
+  },
+  "align-right": {
+    "category": "application",
+    "tags": ["align", "right", "align-right", "jrng"]
+  },
+  "archive": {
+    "category": "application",
+    "tags": ["archive", "jrng"]
+  },
+  "arrow-right": {
+    "category": "actions",
+    "tags": ["arrow", "right", "arrow-right", "jrng"]
+  },
+  "badge": {
+    "category": "business",
+    "tags": ["badge", "jrng"]
+  },
+  "badge-check": {
+    "category": "business",
+    "tags": ["badge", "check", "badge-check", "jrng"]
+  },
+  "bell": {
+    "category": "communication",
+    "tags": ["bell", "jrng"]
+  },
+  "bold": {
+    "category": "application",
+    "tags": ["bold", "jrng"]
+  },
+  "book-open": {
+    "category": "education",
+    "tags": ["book", "open", "book-open", "jrng"]
+  },
+  "box": {
+    "category": "application",
+    "tags": ["box", "jrng"]
+  },
+  "boxes": {
+    "category": "application",
+    "tags": ["boxes", "jrng"]
+  },
+  "calendar": {
+    "category": "places",
+    "tags": ["calendar", "jrng"]
+  },
+  "chart-no-axes-column": {
+    "category": "business",
+    "tags": ["chart", "no", "axes", "column", "chart-no-axes-column", "jrng"]
+  },
+  "check": {
+    "category": "actions",
+    "tags": ["confirm", "complete", "success"]
+  },
+  "check-check": {
+    "category": "actions",
+    "tags": ["check", "check-check", "jrng"]
+  },
+  "chevron-down": {
+    "category": "navigation",
+    "tags": ["arrow", "expand", "south"]
+  },
+  "chevron-left": {
+    "category": "navigation",
+    "tags": ["arrow", "back", "west"]
+  },
+  "chevron-right": {
+    "category": "navigation",
+    "tags": ["arrow", "forward", "east"]
+  },
+  "chevron-up": {
+    "category": "navigation",
+    "tags": ["arrow", "collapse", "north"]
+  },
+  "circle-check": {
+    "category": "actions",
+    "tags": ["circle", "check", "circle-check", "jrng"]
+  },
+  "circle-dot": {
+    "category": "status",
+    "tags": ["circle", "dot", "circle-dot", "jrng"]
+  },
+  "clock": {
+    "category": "places",
+    "tags": ["clock", "jrng"]
+  },
+  "clock-3": {
+    "category": "places",
+    "tags": ["clock", "3", "clock-3", "jrng"]
+  },
+  "close": {
+    "category": "actions",
+    "tags": ["close", "jrng"]
+  },
+  "code": {
+    "category": "application",
+    "tags": ["code", "jrng"]
+  },
+  "code-xml": {
+    "category": "application",
+    "tags": ["code", "xml", "code-xml", "jrng"]
+  },
+  "columns": {
+    "category": "application",
+    "tags": ["columns", "jrng"]
+  },
+  "columns-3": {
+    "category": "application",
+    "tags": ["columns", "3", "columns-3", "jrng"]
+  },
+  "component": {
+    "category": "application",
+    "tags": ["component", "jrng"]
+  },
+  "copy": {
+    "category": "actions",
+    "tags": ["copy", "jrng"]
+  },
+  "database": {
+    "category": "application",
+    "tags": ["database", "jrng"]
+  },
+  "download": {
+    "category": "actions",
+    "tags": ["download", "jrng"]
+  },
+  "edit": {
+    "category": "actions",
+    "tags": ["edit", "jrng"]
+  },
+  "ellipsis": {
+    "category": "actions",
+    "tags": ["ellipsis", "jrng"]
+  },
+  "eraser": {
+    "category": "actions",
+    "tags": ["eraser", "jrng"]
+  },
+  "error": {
+    "category": "status",
+    "tags": ["error", "jrng"]
+  },
+  "eye": {
+    "category": "application",
+    "tags": ["eye", "jrng"]
+  },
+  "eye-off": {
+    "category": "application",
+    "tags": ["eye", "off", "eye-off", "jrng"]
+  },
+  "file": {
+    "category": "application",
+    "tags": ["file", "jrng"]
+  },
+  "file-text": {
+    "category": "application",
+    "tags": ["file", "text", "file-text", "jrng"]
+  },
+  "filter": {
+    "category": "actions",
+    "tags": ["filter", "jrng"]
+  },
+  "folder": {
+    "category": "application",
+    "tags": ["folder", "jrng"]
+  },
+  "folder-code": {
+    "category": "application",
+    "tags": ["folder", "code", "folder-code", "jrng"]
+  },
+  "git-branch": {
+    "category": "application",
+    "tags": ["git", "branch", "git-branch", "jrng"]
+  },
+  "home": {
+    "category": "places",
+    "tags": ["house", "dashboard", "start"]
+  },
+  "image": {
+    "category": "application",
+    "tags": ["image", "jrng"]
+  },
+  "inbox": {
+    "category": "application",
+    "tags": ["inbox", "jrng"]
+  },
+  "info": {
+    "category": "status",
+    "tags": ["information", "help", "details"]
+  },
+  "italic": {
+    "category": "application",
+    "tags": ["italic", "jrng"]
+  },
+  "layers": {
+    "category": "application",
+    "tags": ["layers", "jrng"]
+  },
+  "layout-dashboard": {
+    "category": "application",
+    "tags": ["layout", "dashboard", "layout-dashboard", "jrng"]
+  },
+  "layout-grid": {
+    "category": "application",
+    "tags": ["layout", "grid", "layout-grid", "jrng"]
+  },
+  "lightbulb": {
+    "category": "education",
+    "tags": ["lightbulb", "jrng"]
+  },
+  "link": {
+    "category": "actions",
+    "tags": ["link", "jrng"]
+  },
+  "list": {
+    "category": "application",
+    "tags": ["list", "jrng"]
+  },
+  "list-check": {
+    "category": "application",
+    "tags": ["list", "check", "list-check", "jrng"]
+  },
+  "list-filter": {
+    "category": "actions",
+    "tags": ["list", "filter", "list-filter", "jrng"]
+  },
+  "list-ordered": {
+    "category": "application",
+    "tags": ["list", "ordered", "list-ordered", "jrng"]
+  },
+  "loader-circle": {
+    "category": "actions",
+    "tags": ["loader", "circle", "loader-circle", "jrng"]
+  },
+  "loading": {
+    "category": "actions",
+    "tags": ["loading", "jrng"]
+  },
+  "lock": {
+    "category": "application",
+    "tags": ["lock", "jrng"]
+  },
+  "mail": {
+    "category": "communication",
+    "tags": ["mail", "jrng"]
+  },
+  "map-pin": {
+    "category": "places",
+    "tags": ["map", "pin", "map-pin", "jrng"]
+  },
+  "maximize": {
+    "category": "actions",
+    "tags": ["maximize", "jrng"]
+  },
+  "menu": {
+    "category": "navigation",
+    "tags": ["navigation", "hamburger", "list"]
+  },
+  "message-square": {
+    "category": "communication",
+    "tags": ["message", "square", "message-square", "jrng"]
+  },
+  "message-square-more": {
+    "category": "communication",
+    "tags": ["message", "square", "more", "message-square-more", "jrng"]
+  },
+  "mic": {
+    "category": "actions",
+    "tags": ["mic", "jrng"]
+  },
+  "minimize": {
+    "category": "actions",
+    "tags": ["minimize", "jrng"]
+  },
+  "minus": {
+    "category": "actions",
+    "tags": ["remove", "subtract", "collapse"]
+  },
+  "more-horizontal": {
+    "category": "actions",
+    "tags": ["more", "horizontal", "more-horizontal", "jrng"]
+  },
+  "more-vertical": {
+    "category": "actions",
+    "tags": ["more", "vertical", "more-vertical", "jrng"]
+  },
+  "mouse-pointer-click": {
+    "category": "actions",
+    "tags": ["mouse", "pointer", "click", "mouse-pointer-click", "jrng"]
+  },
+  "move-horizontal": {
+    "category": "actions",
+    "tags": ["move", "horizontal", "move-horizontal", "jrng"]
+  },
+  "palette": {
+    "category": "application",
+    "tags": ["palette", "jrng"]
+  },
+  "panel-left": {
+    "category": "application",
+    "tags": ["panel", "left", "panel-left", "jrng"]
+  },
+  "panel-left-open": {
+    "category": "application",
+    "tags": ["panel", "left", "open", "panel-left-open", "jrng"]
+  },
+  "panel-right-open": {
+    "category": "application",
+    "tags": ["panel", "right", "open", "panel-right-open", "jrng"]
+  },
+  "panel-top": {
+    "category": "application",
+    "tags": ["panel", "top", "panel-top", "jrng"]
+  },
+  "plus": {
+    "category": "actions",
+    "tags": ["add", "create", "new"]
+  },
+  "presentation": {
+    "category": "application",
+    "tags": ["presentation", "jrng"]
+  },
+  "redo": {
+    "category": "actions",
+    "tags": ["redo", "jrng"]
+  },
+  "refresh": {
+    "category": "actions",
+    "tags": ["refresh", "jrng"]
+  },
+  "refresh-cw": {
+    "category": "actions",
+    "tags": ["refresh", "cw", "refresh-cw", "jrng"]
+  },
+  "rotate-cw": {
+    "category": "actions",
+    "tags": ["rotate", "cw", "rotate-cw", "jrng"]
+  },
+  "route": {
+    "category": "navigation",
+    "tags": ["route", "jrng"]
+  },
+  "rows-3": {
+    "category": "application",
+    "tags": ["rows", "3", "rows-3", "jrng"]
+  },
+  "save": {
+    "category": "actions",
+    "tags": ["save", "jrng"]
+  },
+  "scan-line": {
+    "category": "actions",
+    "tags": ["scan", "line", "scan-line", "jrng"]
+  },
+  "search": {
+    "category": "actions",
+    "tags": ["find", "lookup", "magnify"]
+  },
+  "settings": {
+    "category": "application",
+    "tags": ["preferences", "configure", "options"]
+  },
+  "shield-alert": {
+    "category": "status",
+    "tags": ["shield", "alert", "shield-alert", "jrng"]
+  },
+  "sort": {
+    "category": "actions",
+    "tags": ["sort", "jrng"]
+  },
+  "square": {
+    "category": "application",
+    "tags": ["square", "jrng"]
+  },
+  "strikethrough": {
+    "category": "application",
+    "tags": ["strikethrough", "jrng"]
+  },
+  "success": {
+    "category": "status",
+    "tags": ["success", "jrng"]
+  },
+  "table": {
+    "category": "application",
+    "tags": ["table", "jrng"]
+  },
+  "tag": {
+    "category": "business",
+    "tags": ["tag", "jrng"]
+  },
+  "text": {
+    "category": "application",
+    "tags": ["text", "jrng"]
+  },
+  "text-cursor-input": {
+    "category": "application",
+    "tags": ["text", "cursor", "input", "text-cursor-input", "jrng"]
+  },
+  "toggle-left": {
+    "category": "application",
+    "tags": ["toggle", "left", "toggle-left", "jrng"]
+  },
+  "trash": {
+    "category": "actions",
+    "tags": ["trash", "jrng"]
+  },
+  "triangle-alert": {
+    "category": "status",
+    "tags": ["triangle", "alert", "triangle-alert", "jrng"]
+  },
+  "underline": {
+    "category": "application",
+    "tags": ["underline", "jrng"]
+  },
+  "undo": {
+    "category": "actions",
+    "tags": ["undo", "jrng"]
+  },
+  "upload": {
+    "category": "actions",
+    "tags": ["upload", "jrng"]
+  },
+  "user": {
+    "category": "people",
+    "tags": ["person", "profile", "account"]
+  },
+  "users": {
+    "category": "people",
+    "tags": ["people", "team", "group"]
+  },
+  "video": {
+    "category": "application",
+    "tags": ["video", "jrng"]
+  },
+  "volume-2": {
+    "category": "communication",
+    "tags": ["volume", "2", "volume-2", "jrng"]
+  },
+  "warning": {
+    "category": "status",
+    "tags": ["warning", "jrng"]
+  },
+  "waves": {
+    "category": "status",
+    "tags": ["waves", "jrng"]
+  },
+  "x": {
+    "category": "actions",
+    "tags": ["close", "cancel", "remove"]
+  },
+  "zoom-in": {
+    "category": "actions",
+    "tags": ["zoom", "in", "zoom-in", "jrng"]
+  }
+}

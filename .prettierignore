@@ -1,0 +1,8 @@
+node_modules
+dist
+coverage
+.angular
+.angular-build
+pnpm-lock.yaml
+packages/core/src/generated
+packages/core/src/icons

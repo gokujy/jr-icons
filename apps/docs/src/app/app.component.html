@@ -1,0 +1,236 @@
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="JR Icons home">
+    <span class="brand-mark" aria-hidden="true">JR</span>
+    <span>JR Icons</span>
+  </a>
+  <nav aria-label="Primary navigation">
+    <a href="#icons">Icons</a>
+    <a href="#guides">Guides</a>
+    <a href="#contributing">Contribute</a>
+  </nav>
+  <a
+    class="github-link"
+    href="https://github.com/gokujy/jr-icons"
+    aria-label="JR Icons source repository"
+    >GitHub</a
+  >
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="status">Early development · original artwork</div>
+    <h1>Icons built to travel<br />across frameworks.</h1>
+    <p>
+      JR Icons is a small, independent SVG system with a framework-neutral TypeScript core, a
+      first-class Angular and React adapters, and room for future framework integrations.
+    </p>
+    <div class="hero-actions">
+      <a class="button primary" href="#icons">Browse icons</a>
+      <a class="button secondary" href="#installation">Install</a>
+    </div>
+    <div class="hero-icons" aria-label="Example JR icons">
+      @for (name of ['home', 'user', 'settings', 'search', 'check']; track name) {
+        <jr-icon [name]="name" [size]="32" [attr.aria-label]="name"></jr-icon>
+      }
+    </div>
+  </section>
+
+  <section id="icons" class="browser section">
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">Icon browser</span>
+        <h2>Find the right symbol</h2>
+      </div>
+      <span class="count">{{ filteredIcons().length }} of {{ iconDefinitions.length }}</span>
+    </div>
+    <div class="filters">
+      <label class="search-field">
+        <span class="sr-only">Search icons</span>
+        <jr-icon name="search" [size]="19" decorative></jr-icon>
+        <input
+          #searchInput
+          type="search"
+          placeholder="Search by name or tag…"
+          [value]="query()"
+          (input)="query.set(searchInput.value)"
+        />
+      </label>
+      <label class="category-field">
+        <span class="sr-only">Filter by category</span>
+        <select #categorySelect [value]="category()" (change)="setCategory(categorySelect.value)">
+          <option value="all">All categories</option>
+          @for (item of categories; track item) {
+            <option [value]="item">{{ item }}</option>
+          }
+        </select>
+      </label>
+    </div>
+
+    @if (filteredIcons().length) {
+      <div class="icon-grid">
+        @for (icon of filteredIcons(); track icon.name) {
+          <article class="icon-card">
+            <button
+              class="preview"
+              type="button"
+              (click)="copy(icon.name, icon.name + '-name')"
+              [attr.aria-label]="'Copy icon name ' + icon.name"
+            >
+              <jr-icon [name]="icon.name" [size]="34" decorative></jr-icon>
+            </button>
+            <div class="icon-card-info">
+              <strong>{{ icon.name }}</strong>
+              <span>{{ icon.category }}</span>
+            </div>
+            <div class="copy-actions">
+              <button type="button" (click)="copy(icon.name, icon.name + '-name')">
+                {{ copied() === icon.name + '-name' ? 'Copied' : 'Name' }}
+              </button>
+              <button type="button" (click)="copy(angularExample(icon), icon.name + '-angular')">
+                {{ copied() === icon.name + '-angular' ? 'Copied' : 'Angular' }}
+              </button>
+              <button type="button" (click)="copy(reactExample(icon), icon.name + '-react')">
+                {{ copied() === icon.name + '-react' ? 'Copied' : 'React' }}
+              </button>
+              <button type="button" (click)="copy(importExample(icon), icon.name + '-import')">
+                {{ copied() === icon.name + '-import' ? 'Copied' : 'Import' }}
+              </button>
+            </div>
+          </article>
+        }
+      </div>
+    } @else {
+      <div class="empty-state">
+        <jr-icon name="search" [size]="40" decorative></jr-icon>
+        <h3>No icons found</h3>
+        <p>Try a broader search or choose another category.</p>
+        <button type="button" (click)="query.set(''); category.set('all')">Clear filters</button>
+      </div>
+    }
+  </section>
+
+  <section id="installation" class="section docs-section">
+    <div class="section-heading">
+      <div>
+        <span class="eyebrow">Get started</span>
+        <h2>Install only what you need</h2>
+      </div>
+    </div>
+    <div class="guide-grid">
+      <article>
+        <h3>Core package</h3>
+        <p>
+          Use immutable icon definitions or render server-safe SVG strings in any JavaScript app.
+        </p>
+        <pre><code>pnpm add &#64;jr-icons/core</code></pre>
+        <pre><code>import &#123; userIcon, iconToSvg &#125; from '&#64;jr-icons/core';
+
+const svg = iconToSvg(userIcon, &#123; label: 'Account' &#125;);</code></pre>
+      </article>
+      <article>
+        <h3>Angular package</h3>
+        <p>Import the standalone component, then pass a direct icon definition.</p>
+        <pre><code>pnpm add &#64;jr-icons/core &#64;jr-icons/angular</code></pre>
+        <pre><code>&lt;jr-icon [icon]="userIcon" label="Account" /&gt;</code></pre>
+      </article>
+      <article>
+        <h3>React package</h3>
+        <p>Pass a direct definition to the tree-shakable React component.</p>
+        <pre><code>pnpm add &#64;jr-icons/core &#64;jr-icons/react</code></pre>
+        <pre><code>import &#123; JrIcon &#125; from '&#64;jr-icons/react';
+import &#123; userIcon &#125; from '&#64;jr-icons/core/icons/user';
+
+&lt;JrIcon icon=&#123;userIcon&#125; label="Account" /&gt;</code></pre>
+      </article>
+    </div>
+  </section>
+
+  <section id="guides" class="section prose">
+    <span class="eyebrow">Usage guides</span>
+    <h2>A predictable API from source to screen</h2>
+    <div class="topic-grid">
+      <article>
+        <h3>Individual imports & tree shaking</h3>
+        <p>
+          Prefer <code>&#64;jr-icons/core/icons/user</code> for the smallest explicit dependency.
+          Barrel exports are also side-effect-free and tree-shakable.
+        </p>
+      </article>
+      <article>
+        <h3>Registry</h3>
+        <p>
+          Dynamic names are opt-in. Register only the definitions your application needs with
+          <code>iconRegistry.register([userIcon, settingsIcon])</code>. React applications can
+          provide a <code>JrIconRegistry</code> through <code>JrIconProvider</code>.
+        </p>
+      </article>
+      <article>
+        <h3>Accessibility</h3>
+        <p>
+          Supply <code>label</code> for meaningful icons. Unlabelled icons are decorative by
+          default; <code>decorative</code> explicitly applies <code>aria-hidden</code>.
+        </p>
+      </article>
+      <article>
+        <h3>Theming & color</h3>
+        <p>
+          Icons inherit <code>currentColor</code>. Set CSS <code>color</code>, or use the component
+          color input, without editing SVG artwork.
+        </p>
+      </article>
+      <article>
+        <h3>Sizing & stroke width</h3>
+        <p>
+          Numeric and CSS-string sizes are accepted. Width and height can be overridden separately,
+          and the default stroke width of 2 remains configurable.
+        </p>
+      </article>
+      <article>
+        <h3>Animations</h3>
+        <p>
+          Use <code>spin</code> or <code>pulse</code>. Component-scoped animations preserve layout
+          and automatically stop when reduced motion is preferred.
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section integration">
+    <div>
+      <span class="eyebrow">JRNG UI integration</span>
+      <h2>Independent by design</h2>
+    </div>
+    <p>
+      JRNG UI can later expose its own <code>&lt;j-icon name="user"&gt;</code> wrapper around
+      <code>&#64;jr-icons/angular</code>. JR Icons does not depend on JRNG UI, keeping the core
+      useful to Angular, React, plain TypeScript, and other consumers.
+    </p>
+  </section>
+
+  <section id="contributing" class="section prose">
+    <span class="eyebrow">Contributing icons</span>
+    <h2>Original work, consistent craft</h2>
+    <div class="guide-grid">
+      <article>
+        <h3>Design guidelines</h3>
+        <p>
+          Draw on a 24×24 canvas using a 2px currentColor stroke, round linecaps and joins, optical
+          alignment, no fixed colors, scripts, external references, or unnecessary groups.
+        </p>
+      </article>
+      <article>
+        <h3>Release process</h3>
+        <p>
+          Add a Changeset, run <code>pnpm validate</code>, and submit the originality checklist.
+          Maintainers will version and publish packages; automated publishing is intentionally
+          deferred.
+        </p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>JR Icons · MIT licensed</span>
+  <span>Original SVG artwork by the JR Icons project</span>
+</footer>

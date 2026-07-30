@@ -1,0 +1,29 @@
+name: Bug report
+description: Report a reproducible problem in JR Icons
+title: '[Bug]: '
+labels: ['bug']
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Include code, a repository, or exact steps.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: JR Icons, Angular (if applicable), Node.js, and browser versions.
+  - type: textarea
+    id: accessibility
+    attributes:
+      label: Accessibility impact
+      description: Describe any screen reader, keyboard, motion, or contrast impact.

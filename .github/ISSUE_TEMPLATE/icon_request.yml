@@ -1,0 +1,33 @@
+name: Icon request
+description: Suggest a new original JR icon
+title: '[Icon]: '
+labels: ['icon-request']
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Proposed icon name
+      description: Use a concise kebab-case name.
+    validations:
+      required: true
+  - type: textarea
+    id: use-case
+    attributes:
+      label: Generic use cases
+      description: Describe customer, business, dashboard, education, or application contexts.
+    validations:
+      required: true
+  - type: textarea
+    id: concept
+    attributes:
+      label: Visual concept
+      description: Explain the idea without requesting copied artwork from another library.
+    validations:
+      required: true
+  - type: checkboxes
+    id: originality
+    attributes:
+      label: Originality
+      options:
+        - label: I am requesting original JR Icons artwork, not copied or traced library artwork.
+          required: true
