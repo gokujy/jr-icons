@@ -88,9 +88,12 @@ importers:
   packages/angular:
     dependencies:
       '@jr-icons/core':
-        specifier: workspace:*
+        specifier: workspace:^
         version: link:../core
     devDependencies:
+      '@angular/common':
+        specifier: 21.2.18
+        version: 21.2.18(@angular/core@21.2.18(@angular/compiler@21.2.18)(rxjs@7.8.2)(zone.js@0.16.2))(rxjs@7.8.2)
       '@angular/compiler':
         specifier: 21.2.18
         version: 21.2.18
@@ -137,7 +140,7 @@ importers:
   packages/react:
     dependencies:
       '@jr-icons/core':
-        specifier: workspace:*
+        specifier: workspace:^
         version: link:../core
     devDependencies:
       '@testing-library/jest-dom':

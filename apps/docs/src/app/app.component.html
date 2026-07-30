@@ -122,7 +122,7 @@
         <p>
           Use immutable icon definitions or render server-safe SVG strings in any JavaScript app.
         </p>
-        <pre><code>pnpm add &#64;jr-icons/core</code></pre>
+        <pre><code>npm install &#64;jr-icons/core</code></pre>
         <pre><code>import &#123; userIcon, iconToSvg &#125; from '&#64;jr-icons/core';
 
 const svg = iconToSvg(userIcon, &#123; label: 'Account' &#125;);</code></pre>
@@ -130,13 +130,13 @@ const svg = iconToSvg(userIcon, &#123; label: 'Account' &#125;);</code></pre>
       <article>
         <h3>Angular package</h3>
         <p>Import the standalone component, then pass a direct icon definition.</p>
-        <pre><code>pnpm add &#64;jr-icons/core &#64;jr-icons/angular</code></pre>
+        <pre><code>npm install &#64;jr-icons/angular</code></pre>
         <pre><code>&lt;jr-icon [icon]="userIcon" label="Account" /&gt;</code></pre>
       </article>
       <article>
         <h3>React package</h3>
         <p>Pass a direct definition to the tree-shakable React component.</p>
-        <pre><code>pnpm add &#64;jr-icons/core &#64;jr-icons/react</code></pre>
+        <pre><code>npm install &#64;jr-icons/react</code></pre>
         <pre><code>import &#123; JrIcon &#125; from '&#64;jr-icons/react';
 import &#123; userIcon &#125; from '&#64;jr-icons/core/icons/user';
 

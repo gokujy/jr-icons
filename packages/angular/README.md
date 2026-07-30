@@ -4,7 +4,7 @@ Angular components and an optional name registry for JR Icons. Direct imports fr
 `@jr-icons/core/icons/*` are recommended for tree shaking.
 
 ```bash
-pnpm add @jr-icons/core @jr-icons/angular
+npm install @jr-icons/angular
 ```
 
 ```ts

@@ -23,24 +23,23 @@ concepts—while remaining independently implemented and independently consumabl
 ## Installation
 
 ```bash
-pnpm add @jr-icons/core
+npm install @jr-icons/core
 ```
 
 For Angular:
 
 ```bash
-pnpm add @jr-icons/core @jr-icons/angular
+npm install @jr-icons/angular
 ```
 
 For React:
 
 ```bash
-pnpm add @jr-icons/core @jr-icons/react
+npm install @jr-icons/react
 ```
 
-Install only the framework adapter your application needs. Angular users do not need the React
-package, React users do not need the Angular package, and framework-independent applications can
-use `@jr-icons/core` by itself.
+Each framework adapter installs `@jr-icons/core` automatically. Install only the framework adapter
+your application needs; framework-independent applications can use `@jr-icons/core` by itself.
 
 ## Core usage
 

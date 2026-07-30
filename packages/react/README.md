@@ -3,7 +3,7 @@
 React adapter for the original, framework-independent definitions in `@jr-icons/core`.
 
 ```bash
-pnpm add @jr-icons/core @jr-icons/react
+npm install @jr-icons/react
 ```
 
 Direct imports are recommended:

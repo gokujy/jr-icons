@@ -40,7 +40,7 @@
     "clean": "node -e \"require('node:fs').rmSync('dist',{recursive:true,force:true})\""
   },
   "dependencies": {
-    "@jr-icons/core": "workspace:*"
+    "@jr-icons/core": "workspace:^"
   },
   "peerDependencies": {
     "react": ">=18 <20",

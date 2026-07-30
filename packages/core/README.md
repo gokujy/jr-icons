@@ -3,7 +3,7 @@
 Framework-independent, immutable JR Icons definitions and SVG utilities.
 
 ```bash
-pnpm add @jr-icons/core
+npm install @jr-icons/core
 ```
 
 ```ts

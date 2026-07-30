@@ -40,12 +40,14 @@
     "clean": "node -e \"for(const p of ['dist','.angular-build'])require('node:fs').rmSync(p,{recursive:true,force:true})\""
   },
   "dependencies": {
-    "@jr-icons/core": "workspace:*"
+    "@jr-icons/core": "workspace:^"
   },
   "peerDependencies": {
+    "@angular/common": ">=19 <22",
     "@angular/core": ">=19 <22"
   },
   "devDependencies": {
+    "@angular/common": "21.2.18",
     "@angular/compiler": "21.2.18",
     "@angular/compiler-cli": "21.2.18",
     "@angular/core": "21.2.18",

@@ -9,5 +9,5 @@ export default defineConfig({
   splitting: true,
   treeshake: true,
   target: 'es2022',
-  external: ['@angular/core', '@jr-icons/core'],
+  external: ['@angular/common', '@angular/core', '@jr-icons/core'],
 });
