@@ -26,9 +26,8 @@ test-only changes generally do not need one.
 6. Add or update behavioral tests where the contribution changes generation behavior.
 7. Complete every item in `.github/ICON_CONTRIBUTION_CHECKLIST.md`.
 
-Never copy, trace, translate, mechanically modify, or reuse SVG path data from Lucide, Material
-Icons, PrimeIcons, Font Awesome, Heroicons, or any other icon source. Libraries may be considered
-only as feature and naming references.
+Never copy, trace, translate, mechanically modify, or reuse SVG path data from third-party icon
+sources. Other libraries may be considered only as feature and naming references.
 
 ## Code standards
 
